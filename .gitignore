@@ -17,3 +17,6 @@ Documents/
 
 # Banco de Dados Vetorial Local
 chroma_db/
+
+# Projetos com repositório próprio
+/digital-persona-factory/
